@@ -1,7 +1,7 @@
-package com.example.lab_7;
+package com.example.lab_7.controller;
 
-import com.example.lab_7.Product;
-import com.example.lab_7.ProductService;
+import com.example.lab_7.model.Product;
+import com.example.lab_7.service.ProductService;
 import org.springframework.http.ResponseEntity;
 import org.springframework.stereotype.Controller;
 import org.springframework.web.bind.annotation.*;

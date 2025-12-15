@@ -1,6 +1,6 @@
-package com.example.lab_7;
+package com.example.lab_7.service;
 
-import com.example.lab_7.Product;
+import com.example.lab_7.model.Product;
 import org.springframework.stereotype.Service;
 
 import java.util.*;

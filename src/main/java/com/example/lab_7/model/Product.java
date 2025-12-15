@@ -1,4 +1,4 @@
-package com.example.lab_7;
+package com.example.lab_7.model;
 
 public class Product {
 
